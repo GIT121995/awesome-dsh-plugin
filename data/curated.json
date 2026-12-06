@@ -1,5 +1,6 @@
 {
   "category_overrides": {
+    "fanci0813/dsh-trae": "integrations-sharing",
     "vlln/plugin-registry": "ecosystem-resources",
     "vlln/dsh-loop": "agents-workflows",
     "fuhefei/dsh-sentinel": "agents-workflows",
